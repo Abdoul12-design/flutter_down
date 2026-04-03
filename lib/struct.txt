@@ -1,0 +1,38 @@
+lib/
+├── main.dart
+├── models/
+│   └── video_item.dart
+├── services/
+│   └── downloader_service.dart
+└── widgets/
+    └── video_list_tile.dart
+    
+video_download/
+├── assets/
+│   ├── bin/
+│   │   ├── yt-dlp               ← pour Linux
+│   │   ├── yt-dlp.exe           ← Windows
+│   │   └── yt-dlp_macos         ← macOS
+│   └── ffmpeg/
+│       ├── linux/
+│       │   ├── ffmpeg
+│       │   └── ffprobe
+│       ├── macos/
+│       │   └── ffmpeg
+│       └── windows/
+│           ├── ffmpeg.exe
+│           └── ffprobe.exe
+├── lib/
+│   ├── main.dart
+│   ├── models/
+│   │   ├── video_item.dart
+│   │   └── download_history_item.dart
+│   ├── services/
+│   │   └── downloader_service.dart
+│   └── widgets/
+│       └── video_list_tile.dart
+├── pubspec.yaml
+├── analysis_options.yaml
+└── README.md   ← (optionnel mais utile)
+
+
